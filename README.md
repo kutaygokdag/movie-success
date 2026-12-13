@@ -18,11 +18,12 @@ python -m src.baselines    # scikit-learn baselines -> results/baselines.csv
 ```
 
 The raw data is committed, so no TMDb API key is needed. The collection code is in
-`notebooks/01_proof_of_concept.ipynb` and reads the key from the `TMDB_API_KEY` environment variable.
+`notebooks/ProofOfConcept.ipynb` and reads the key from the `TMDB_API_KEY` environment variable.
 
 ## Rules for everyone
 
-- Use `build_features` (src/features.py) and src/evaluate.py for every model so results are comparable.
+- Use `build_features` (src/features.py) for the inputs and `split_data` (src/evaluate.py) for the 70/30 train/test split, then score with `regression_fit` / `classification_fit`. This way every model is tested on the same movies.
+
 - Model interface: `fit(X, y)`, `predict(X)`, and for classifiers `predict_proba(X)` returning an (n, 2) array. Inputs are NumPy arrays.
 - Models standardize features inside `fit()` using training rows only.
 - Compare against `results/baselines.csv`. Report accuracy next to the always-guess-majority baseline (72%).
