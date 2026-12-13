@@ -40,7 +40,7 @@ def clean(df: pd.DataFrame, verbose: bool = True) -> pd.DataFrame:
 
     # Streaming / special releases 
     before = len(df)
-    df = df[df["title"].isin(NOT_THEATRICAL)]
+    df = df[~df["title"].isin(NOT_THEATRICAL)]
     if verbose: 
         print(f"Removed {before - len(df)} streaming / special releases")
 
