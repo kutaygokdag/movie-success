@@ -1,0 +1,5 @@
+,median,q25,q75,min,max
+Budget ($ millions),90.0,37.5,160.0,1.0,658.8
+Worldwide revenue ($ millions),306.94,138.5,565.2,0.57,2890.95
+Revenue / budget,3.82,2.36,5.99,0.29,66.74
+Runtime (minutes),117.0,105.0,131.5,66.0,215.0
