@@ -1,0 +1,39 @@
+check,value
+"Q1 ridge test R2, all 15 inputs",0.609
+"Q1 ridge test R2, log budget only",0.576
+Q2 test films labelled strong profit by logistic regression,141.0
+Q2 test films labelled strong profit by random forest,142.0
+Q2 test films,156.0
+"Q2 accuracy margin of error (95%, binomial) on the test set",0.071
+"Q1 ridge test R2: bootstrap 95% interval, low",0.501
+"Q1 ridge test R2: bootstrap 95% interval, high",0.682
+"Q2 logistic test AUC: bootstrap 95% interval, low",0.482
+"Q2 logistic test AUC: bootstrap 95% interval, high",0.687
+"Q2 random forest test AUC: bootstrap 95% interval, low",0.504
+"Q2 random forest test AUC: bootstrap 95% interval, high",0.709
+"Q2 logistic accuracy minus always-guess: bootstrap 95% interval, low",-0.071
+"Q2 logistic accuracy minus always-guess: bootstrap 95% interval, high",0.026
+"Q2 random forest accuracy minus always-guess: bootstrap 95% interval, low",-0.032
+"Q2 random forest accuracy minus always-guess: bootstrap 95% interval, high",0.058
+Q1 ridge test R2 over 200 splits: median,0.561
+Q1 ridge test R2 over 200 splits: 5th percentile,0.453
+Q1 ridge test R2 over 200 splits: 95th percentile,0.628
+Q2 logistic test AUC over 200 splits: median,0.604
+Q2 logistic test AUC over 200 splits: 5th percentile,0.527
+Q2 logistic test AUC over 200 splits: 95th percentile,0.672
+Q1 share of 200 splits where ridge test R2 beats training R2,0.28
+Non-English films,17.0
+"Q1 ridge mean absolute error (log units), English films",0.546
+"Q1 ridge mean absolute error (log units), non-English films",1.226
+"Q1 ridge typical miss factor, English films",1.727
+"Q1 ridge typical miss factor, non-English films",3.409
+Share of 20000 language shuffles with a gap this large,0.0
+"Q1 ridge typical miss factor, English films under $25M",2.005
+"Q1 ridge typical miss factor, non-English films under $25M",3.499
+Films under $25M: English,74.0
+Films under $25M: non-English,16.0
+"Q1 ridge typical miss factor, best genre group",1.526
+"Q1 ridge typical miss factor, worst genre group",2.036
+Slope of log revenue on log budget,0.745
+"Slope: bootstrap 95% interval, low",0.669
+"Slope: bootstrap 95% interval, high",0.828
