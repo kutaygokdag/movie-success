@@ -15,6 +15,7 @@ Models: a hand-coded NumPy model (ridge and logistic regression) and a scikit-le
 pip install -r requirements.txt
 python -m src.clean        # data/raw/movies.csv -> data/processed/movies_clean.csv (519 rows)
 python -m src.baselines    # scikit-learn baselines -> results/baselines.csv
+python -m src.data_summary
 ```
 
 The raw data is committed, so no TMDb API key is needed. The collection code is in
