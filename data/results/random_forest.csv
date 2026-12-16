@@ -1,3 +1,0 @@
-question,model,R-squared,RMSE,cv_score,settings,Accuracy,F1,ROC-AUC
-Q1,Random forest (tuned),0.582,0.769,0.499,"{'max_features': 1.0, 'min_samples_leaf': 3}",,,
-Q2,Random forest (tuned),,,0.683,"{'class_weight': None, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.731,0.835,0.609
