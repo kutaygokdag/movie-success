@@ -16,6 +16,8 @@ pip install -r requirements.txt
 python -m src.clean        # data/raw/movies.csv -> data/processed/movies_clean.csv (519 rows)
 python -m src.baselines    # scikit-learn baselines -> results/baselines.csv
 python -m src.data_summary
+python -m src.models.random_forest    # random forest -> results/random_forest.csv, and two figures
+python -m src.models.knn_results      # k-NN -> results/knn_q1.csv, knn_q2.csv, and two figures
 ```
 
 The raw data is committed, so no TMDb API key is needed. The collection code is in
