@@ -7,7 +7,7 @@ DS 3000 final project. We study ~520 popular movies (2010-2024) from TMDb and as
 
 Team: Nhu "Katie" Lau, Kutay Deniz Gokdag, Michael Li Fan Cheong
 
-Models: a hand-coded NumPy model (ridge and logistic regression) and a scikit-learn random forest.
+Models: a hand-coded NumPy k-nearest neighbors (k-NN) model and a scikit-learn random forest.
 
 ## Reproduce
 
