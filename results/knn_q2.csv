@@ -1,0 +1,4 @@
+,Accuracy,F1,ROC-AUC
+Training set,0.719,0.833,0.715
+Test set,0.731,0.841,0.603
+Always guess most common,0.718,0.836,0.5

@@ -7,7 +7,7 @@ DS 3000 final project. We study ~520 popular movies (2010-2024) from TMDb and as
 
 Team: Nhu "Katie" Lau, Kutay Deniz Gokdag, Michael Li Fan Cheong
 
-Models: a hand-coded NumPy model (ridge and logistic regression) and a scikit-learn random forest.
+Models: a hand-coded NumPy k-nearest neighbors (k-NN) model and a scikit-learn random forest.
 
 ## Reproduce
 
@@ -16,6 +16,8 @@ pip install -r requirements.txt
 python -m src.clean        # data/raw/movies.csv -> data/processed/movies_clean.csv (519 rows)
 python -m src.baselines    # scikit-learn baselines -> results/baselines.csv
 python -m src.data_summary
+python -m src.models.random_forest    # random forest -> results/random_forest.csv, and two figures
+python -m src.models.knn_results      # k-NN -> results/knn_q1.csv, knn_q2.csv, and two figures
 ```
 
 The raw data is committed, so no TMDb API key is needed. The collection code is in
